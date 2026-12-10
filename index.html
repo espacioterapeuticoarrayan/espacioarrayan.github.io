@@ -9,248 +9,281 @@
 
 <style>
 
-/* PALETA DE COLORES */
-:root{
-    --verde:#315c52;
-    --verde-claro:#dce9dc;
-    --verde-suave:#edf3eb;
-    --terracota:#c77d63;
-    --crema:#faf6ef;
-    --blanco:#ffffff;
-    --texto:#39443f;
+/* COLORES GENERALES */
+
+:root {
+    --crema: #FFF8F2;
+    --ciruela: #503449;
+    --coral: #E87561;
+    --terracota: #C65F4B;
+    --amarillo: #F2C45B;
+    --turquesa: #438F8A;
+    --texto: #484047;
+    --blanco: #FFFFFF;
 }
 
-/* GENERAL */
-*{
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+* {
+    box-sizing: border-box;
 }
 
-body{
-    margin:0;
-    font-family:'Arial',sans-serif;
-    background:var(--crema);
-    color:var(--texto);
-    line-height:1.7;
+html {
+    scroll-behavior: smooth;
 }
 
-/* ENCABEZADO */
-header{
-    background:linear-gradient(135deg,#dce9dc,#f7e9dc);
-    padding:65px 20px;
-    text-align:center;
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: var(--crema);
+    color: var(--texto);
+    line-height: 1.7;
 }
 
-.logo{
-    width:115px;
-    margin-bottom:15px;
+/* HEADER */
+
+header {
+    background: linear-gradient(
+        130deg,
+        #F4A18F 0%,
+        #F5C47A 55%,
+        #F6D98B 100%
+    );
+    padding: 75px 20px;
+    text-align: center;
+    color: var(--ciruela);
 }
 
-header h1{
-    font-size:40px;
-    color:var(--verde);
-    margin:5px 0;
+.logo {
+    width: 125px;
+    margin-bottom: 20px;
+    border-radius: 50%;
 }
 
-header p{
-    font-size:18px;
-    max-width:700px;
-    margin:15px auto;
-    font-style:italic;
+header h1 {
+    font-size: 42px;
+    margin: 5px 0 15px;
+    color: var(--ciruela);
+}
+
+header p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    font-style: italic;
+    color: #59434D;
 }
 
 /* BOTONES */
-.button{
-    display:inline-block;
-    padding:13px 24px;
-    background:var(--verde);
-    color:white;
-    text-decoration:none;
-    border-radius:30px;
-    font-size:15px;
-    font-weight:bold;
-    border:none;
-    cursor:pointer;
-    transition:0.3s;
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    background: var(--ciruela);
+    color: white;
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.button:hover{
-    background:var(--terracota);
-    transform:translateY(-2px);
-}
-
-/* BOTÓN SECUNDARIO */
-.button-secondary{
-    background:var(--terracota);
-}
-
-.button-secondary:hover{
-    background:var(--verde);
+.button:hover {
+    background: var(--terracota);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(80,52,73,0.18);
 }
 
 /* SECCIONES */
-section{
-    padding:65px 20px;
-    max-width:1100px;
-    margin:auto;
+
+section {
+    padding: 65px 20px;
+    max-width: 1100px;
+    margin: auto;
 }
 
-h2{
-    color:var(--verde);
-    font-size:29px;
-    margin-bottom:25px;
-    text-align:center;
+h2 {
+    color: var(--ciruela);
+    font-size: 30px;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 55%;
+    height: 5px;
+    background: var(--coral);
+    border-radius: 10px;
+    margin-top: 5px;
 }
 
 /* TARJETAS */
-.card{
-    background:var(--blanco);
-    padding:30px;
-    border-radius:20px;
-    box-shadow:0 5px 20px rgba(49,92,82,0.07);
+
+.card {
+    background: var(--blanco);
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(80,52,73,0.08);
 }
 
 /* SOBRE NOSOTRAS */
-.about{
-    display:grid;
-    grid-template-columns:1.2fr 0.8fr;
-    gap:35px;
-    align-items:center;
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
 }
 
-.about img{
-    width:100%;
-    border-radius:18px;
-}
-
-/* GRILLAS */
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:25px;
+.about img {
+    width: 100%;
+    border-radius: 20px;
 }
 
 /* SERVICIOS Y EQUIPO */
-.profile{
-    background:white;
-    padding:30px 24px;
-    border-radius:20px;
-    text-align:center;
-    box-shadow:0 5px 20px rgba(49,92,82,0.07);
-    transition:0.3s;
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
 }
 
-.profile:hover{
-    transform:translateY(-5px);
+.profile {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(80,52,73,0.08);
+    text-align: center;
+    transition: 0.3s;
+    border-top: 7px solid var(--coral);
 }
 
-.profile h3{
-    color:var(--verde);
-    font-size:21px;
+.profile:nth-child(2) {
+    border-top-color: var(--turquesa);
 }
 
-.price{
-    font-size:24px;
-    color:var(--terracota);
-    font-weight:bold;
-    margin:20px 0;
+.profile:nth-child(3) {
+    border-top-color: var(--amarillo);
+}
+
+.profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(80,52,73,0.13);
+}
+
+.profile h3 {
+    color: var(--ciruela);
+    font-size: 21px;
+}
+
+/* PRECIOS */
+
+.profile strong {
+    color: var(--terracota);
+    font-size: 25px;
 }
 
 /* FOTOS EQUIPO */
-.team-photo{
-    width:115px;
-    height:115px;
-    object-fit:cover;
-    border-radius:50%;
-    border:4px solid var(--verde-claro);
+
+.team-photo {
+    width: 115px;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: block;
+    border: 5px solid #F5C4B8;
+}
+
+.profile:nth-child(2) .team-photo {
+    border-color: #A9D5CE;
 }
 
 /* AGENDA */
-#agenda{
-    background:var(--verde-suave);
-    max-width:100%;
-    padding:65px 20px;
-}
 
-.agenda-container{
-    max-width:1050px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:20px;
-    box-shadow:0 5px 20px rgba(49,92,82,0.08);
-}
-
-.agenda-info{
-    text-align:center;
-    margin-bottom:20px;
-}
-
-.selected-service{
-    color:var(--terracota);
-    font-weight:bold;
-    font-size:19px;
-}
-
-iframe{
-    width:100%;
-    height:750px;
-    border:none;
-    border-radius:15px;
+iframe {
+    display: block;
+    width: 100%;
+    border: none;
+    border-radius: 18px;
+    background: white;
 }
 
 /* CONTACTO */
-.contact-box{
-    background:var(--verde);
-    color:white;
-    padding:40px 25px;
-    border-radius:22px;
-    text-align:center;
+
+.contact-box {
+    background: linear-gradient(
+        135deg,
+        #F9D5CB,
+        #F9E6B9
+    );
+    padding: 40px 25px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(80,52,73,0.07);
 }
 
-.contact-box h2{
-    color:white;
+.contact-box a {
+    color: var(--ciruela);
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.contact-box a{
-    color:#f5d5c5;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.contact-box p{
-    margin:15px 0;
+.contact-box a:hover {
+    color: var(--terracota);
 }
 
 /* FOOTER */
-footer{
-    background:#dce9dc;
-    text-align:center;
-    padding:25px;
-    color:var(--verde);
+
+footer {
+    background: var(--ciruela);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
 }
 
 /* RESPONSIVE */
-@media(max-width:700px){
 
-    header h1{
-        font-size:31px;
+@media (max-width: 700px) {
+
+    .about {
+        grid-template-columns: 1fr;
     }
 
-    .about{
-        grid-template-columns:1fr;
+    header {
+        padding: 55px 20px;
     }
 
-    section{
-        padding:45px 18px;
+    header h1 {
+        font-size: 31px;
     }
 
-    .agenda-container{
-        padding:15px;
+    header p {
+        font-size: 16px;
     }
 
-    iframe{
-        height:700px;
+    h2 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 45px 18px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    iframe {
+        height: 650px;
     }
 
 }
@@ -260,27 +293,24 @@ footer{
 
 <body>
 
-<!-- INICIO -->
 <header>
 
-<img src="logocircular.jpeg" class="logo">
+<img src="logoarrayan.jpeg" class="logo">
 
-<h1>Espacio Terapéutico Arrayán 🌿</h1>
+<h1>🌿 Espacio Terapéutico Arrayán</h1>
 
 <p>
-Un espacio de psicoterapia orientado al bienestar y desarrollo integral,
-desde una mirada cálida, humana y profesional.
+Un espacio de psicoterapia orientado al bienestar y desarrollo integral, desde una mirada cálida, humana y profesional.
 </p>
 
-<a class="button button-secondary"
-href="https://wa.me/56997715517?text=Hola,%20quiero%20agendar%20una%20sesión">
+<a class="button" href="https://wa.me/56997715517?text=Hola,%20quiero%20agendar%20una%20sesión">
 Agendar por WhatsApp
 </a>
 
 </header>
 
-
 <!-- SOBRE NOSOTRAS -->
+
 <section>
 
 <h2>Sobre nosotras</h2>
@@ -290,112 +320,84 @@ Agendar por WhatsApp
 <div>
 
 <p>
-Somos Espacio Arrayán 🌿, un espacio de acompañamiento psicológico
-online orientado al bienestar emocional, los vínculos y el desarrollo
-personal y colectivo.
+Somos Espacio Arrayán 🌿, un espacio de acompañamiento psicológico online orientado al bienestar emocional, los vínculos y el desarrollo personal y colectivo.
 </p>
 
 <p>
-Nuestro trabajo surge desde una mirada sistémica y comunitaria,
-entendiendo que las experiencias personales también se construyen
-en relación con nuestros contextos, vínculos y redes de apoyo.
+Nuestro trabajo surge desde una mirada sistémica y comunitaria, entendiendo que las experiencias personales también se construyen en relación con nuestros contextos, vínculos y redes de apoyo.
 </p>
 
 <p>
-Buscamos ofrecer un espacio cercano, respetuoso y humano,
-donde cada proceso pueda ser acompañado desde la escucha,
-el cuidado y la reflexión compartida.
+Buscamos ofrecer un espacio cercano, respetuoso y humano, donde cada proceso pueda ser acompañado desde la escucha, el cuidado y la reflexión compartida.
 </p>
 
 <p>
-Además de la atención psicológica individual, desarrollamos
-espacios psicoeducativos, talleres y encuentros grupales
-orientados al bienestar integral y la construcción de comunidad.
+Además de la atención psicológica individual, desarrollamos espacios psicoeducativos, talleres y encuentros grupales orientados al bienestar integral y la construcción de comunidad.
 </p>
 
 </div>
 
 <div>
-<img src="sobre.jpg" alt="Espacio Terapéutico Arrayán">
+<img src="sobre.jpg">
 </div>
 
 </div>
 
 </section>
 
-
 <!-- SERVICIOS -->
+
 <section>
 
-<h2>Nuestros servicios</h2>
-
-<p style="text-align:center;margin-bottom:35px;">
-Selecciona el servicio que mejor se adapte a lo que estás buscando.
-Podrás revisar los horarios disponibles y reservar tu sesión.
-</p>
+<h2>Servicios</h2>
 
 <div class="grid">
 
-<!-- SERVICIO 1 -->
 <div class="profile">
 
 <h3>Psicoterapia Adulto</h3>
 
 <p>
-Proceso terapéutico continuo orientado al bienestar emocional,
-la comprensión personal y el trabajo sobre los vínculos.
+Proceso terapéutico profundo y continuo orientado al bienestar emocional y relacional.
 </p>
 
-<div class="price">$25.000</div>
+<p><strong>$20.000</strong></p>
 
-<button class="button"
-onclick="seleccionarServicio('Psicoterapia Adulto','URL_CALENDLY_ADULTO')">
-Seleccionar servicio
-</button>
+<a class="button" href="https://mpago.la/1BtNyuv">
+Pagar sesión
+</a>
 
 </div>
 
-
-<!-- SERVICIO 2 -->
 <div class="profile">
 
 <h3>Acompañamiento Psicológico</h3>
 
 <p>
-Espacio de orientación, escucha y contención emocional
-para momentos específicos y procesos de cambio.
+Espacio de orientación y contención emocional para momentos específicos.
 </p>
 
-<div class="price">$18.000</div>
+<p><strong>$16.000</strong></p>
 
-<button class="button"
-onclick="seleccionarServicio('Acompañamiento Psicológico','URL_CALENDLY_ACOMPANAMIENTO')">
-Seleccionar servicio
-</button>
+<a class="button" href="https://mpago.la/1G2u2hW">
+Pagar sesión
+</a>
 
 </div>
 
-
-<!-- SERVICIO 3 -->
 <div class="profile">
 
 <h3>Psicoterapia Estudiante</h3>
 
 <p>
-Atención psicológica online con valor preferencial
-para estudiantes de pregrado.
+Atención psicológica online con valor preferencial para estudiantes.
 </p>
 
-<div class="price">$18.000</div>
+<p><strong>$15.000</strong></p>
 
-<button class="button"
-onclick="seleccionarServicio('Psicoterapia Estudiante','URL_CALENDLY_ESTUDIANTE')">
-Seleccionar servicio
-</button>
-
-<p style="font-size:13px;">
-Requiere certificado de alumno regular.
-</p>
+<a class="button" href="https://mpago.la/1psVgBf">
+Pagar sesión
+</a>
 
 </div>
 
@@ -403,43 +405,29 @@ Requiere certificado de alumno regular.
 
 </section>
 
-
 <!-- AGENDA -->
-<section id="agenda">
 
-<div class="agenda-container">
+<section>
 
 <h2>Agenda tu sesión</h2>
 
-<div class="agenda-info">
+<div class="card">
 
 <p>
-Estás reservando:
+Selecciona el horario disponible que más acomode a tu proceso.
 </p>
-
-<p class="selected-service" id="service-name">
-Selecciona primero uno de nuestros servicios.
-</p>
-
-<p>
-Revisa el calendario y selecciona la fecha y hora
-que más acomode a tu disponibilidad.
-</p>
-
-</div>
 
 <iframe
-id="calendly-frame"
-src="about:blank"
-title="Calendario de reservas">
+src="https://calendly.com/espacioterapeutico-arrayan/atencion-online"
+height="700">
 </iframe>
 
 </div>
 
 </section>
 
-
 <!-- EQUIPO -->
+
 <section>
 
 <h2>Nuestro equipo</h2>
@@ -448,26 +436,25 @@ title="Calendario de reservas">
 
 <div class="profile">
 
-<img src="fotomariposaequipo.jpeg"
-class="team-photo"
-alt="María Paz Duque">
+<img src="fotomaripi.jpeg" class="team-photo">
 
 <h3>María Paz Duque S.</h3>
 
-<p>Psicóloga Sistémica Comunitaria</p>
+<p>
+Psicóloga Sistémica Comunitaria
+</p>
 
 </div>
-
 
 <div class="profile">
 
-<img src="fotoyovi.jpg"
-class="team-photo"
-alt="Yovanka Fuentes">
+<img src="fotoyovi.jpg" class="team-photo">
 
 <h3>Yovanka Fuentes V.</h3>
 
-<p>Psicóloga Constructivista Sistémica</p>
+<p>
+Psicóloga Constructivista Sistémica
+</p>
 
 </div>
 
@@ -475,70 +462,35 @@ alt="Yovanka Fuentes">
 
 </section>
 
-
 <!-- CONTACTO -->
+
 <section>
+
+<h2>Contacto</h2>
 
 <div class="contact-box">
 
-<h2>Conversemos 🌿</h2>
-
-<p>
-Si tienes dudas sobre nuestros servicios o necesitas
-orientación para elegir el espacio más adecuado,
-estamos disponibles para acompañarte.
-</p>
+<p>🌿 Instagram</p>
 
 <p>
 <a href="https://instagram.com/espacioterapeutico_arrayan">
-📷 Instagram: @espacioterapeutico_arrayan
+@espacioterapeutico_arrayan
 </a>
 </p>
 
-<p>
-✉ espacioterapeutico.arrayan@gmail.com
-</p>
+<p>✉ espacioterapeutico.arrayan@gmail.com</p>
 
-<p>
-📱 +56 9 9771 5517
-</p>
-
-<a class="button button-secondary"
-href="https://wa.me/56997715517?text=Hola,%20quisiera%20hacer%20una%20consulta">
-Escríbenos
-</a>
+<p>📱 +56 9 9771 5517</p>
 
 </div>
 
 </section>
 
-
-<!-- FOOTER -->
 <footer>
 
 <p>🌿 Espacio Terapéutico Arrayán</p>
 
-<p>Un espacio para escuchar, comprender y acompañar.</p>
-
 </footer>
-
-
-<!-- FUNCIONAMIENTO DE LA AGENDA -->
-<script>
-
-function seleccionarServicio(nombre,calendly){
-
-    document.getElementById("service-name").textContent = nombre;
-
-    document.getElementById("calendly-frame").src = calendly;
-
-    document.getElementById("agenda").scrollIntoView({
-        behavior:"smooth"
-    });
-
-}
-
-</script>
 
 </body>
 </html>
